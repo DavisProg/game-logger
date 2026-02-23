@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tailwind sources for purge */
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+/* Custom base styles */
+@layer base {
+    body {
+        /* sky blue background with white default text */
+        background-color: #0ea5e9; /* Tailwind sky-500 */
+        color: #ffffff;
+        /* simple fallback styling instead of @apply */
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        line-height: 1.5;
+    }
+    h1,h2,h3,h4,h5,h6 {
+        font-weight: 700;
+    }
+    a {
+        color: #ffffff;
+    }
+    button {
+        background-color: #ffffff;
+        color: #000000;
+        border-radius: 0.375rem;
+        padding: 0.5rem 1rem;
+    }
+}
+
+/* Reusable component classes */
+@layer components {
+    .card {
+        background-color: transparent;
+        color: #ffffff;
+        padding: 1.5rem;
+        border-radius: 0.5rem;
+        /* subtle white border for separation */
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+}
